@@ -1,1 +1,2 @@
-learning github api get,post,patch,put requests
+this is the updated version 
+                of GET,POST,PATCH,PUT requests
